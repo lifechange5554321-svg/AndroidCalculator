@@ -1,2 +1,18 @@
-# AndroidCalculator
-An Android calculator project developed while learning Git and GitHub.
+# Android Calculator
+
+A simple Android calculator built with Python.
+
+## Features
+
+- Addition
+- Subtraction
+- Multiplication
+- Division
+
+## Project Status
+
+Under development.
+
+## Purpose
+
+This project is being developed as a practical learning project for Git and GitHub.
