@@ -16,3 +16,7 @@ Under development.
 ## Purpose
 
 This project is being developed as a practical learning project for Git and GitHub.
+
+## Learning Progress
+
+Learning Git and GitHub step by step.
